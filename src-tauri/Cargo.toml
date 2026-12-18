@@ -1,0 +1,49 @@
+[package]
+name = "widggy"
+version = "0.9.0"
+description = "widggy: a local-first desktop widget studio by PixoDesigns"
+authors = ["S.Md.Afzal (PixoDesigns) <https://pixodesigns.in>"]
+license = "MIT"
+repository = "https://github.com/YOUR-USERNAME/widggy"
+homepage = "https://pixodesigns.in"
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "widggy_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-single-instance = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_UI_Accessibility",
+  "Win32_Graphics_Gdi",
+  "Win32_Graphics_Dwm",
+  "Win32_System_Registry",
+  "Win32_Storage_Packaging_Appx",
+  "Win32_System_Threading",
+  "Win32_System_SystemInformation",
+  "Win32_System_Power",
+] }
+# WinRT APIs used only when installed from the Microsoft Store (startup task, activation kind)
+# WinRT: Store startup task, media session (play/pause/next) and calendar (Store build only)
+windows = { version = "0.61", features = ["ApplicationModel", "ApplicationModel_Activation", "ApplicationModel_Appointments", "Foundation", "Foundation_Collections", "Media_Control"] }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

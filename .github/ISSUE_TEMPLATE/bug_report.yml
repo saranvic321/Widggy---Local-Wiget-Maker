@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in widggy isn't working
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! Please check the open issues first, in case someone already reported it.
+  - type: input
+    id: version
+    attributes:
+      label: widggy version
+      description: Settings → About shows it.
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options: ["Windows 11", "Windows 10", "Other"]
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Where did you get widggy?
+      options: ["Microsoft Store", "GitHub Releases", "Built it myself"]
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error text
+      description: Drag images here. For build errors, paste from the first line that says "error".

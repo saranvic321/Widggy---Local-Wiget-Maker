@@ -1,0 +1,32 @@
+name: Share a widget
+description: Submit a widget for the community packs
+labels: ["widget"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Widget name
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Widget file and screenshot
+      description: Export it from widggy as a .widggy.json file, zip it, and drag it here with a screenshot.
+    validations:
+      required: true
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Checklist
+      options:
+        - label: I made this widget, and I'm happy for it to be shared under the MIT License.
+          required: true
+        - label: It doesn't use the widggy logo or Bloop artwork in a way that suggests it's official.
+          required: true
