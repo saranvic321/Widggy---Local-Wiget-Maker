@@ -3,7 +3,7 @@
 ## Reporting a problem
 If you find a security issue, **please don't open a public issue.** Report it privately instead:
 - On GitHub: open the **Security** tab of this repository and click **Report a vulnerability**, or
-- Email [your-email@your-domain.com].
+- Email saranmd77@gmail.com.
 
 Please include the widggy version, the steps to reproduce, and what an attacker could do. You'll get a reply within 7 days, and credit in the release notes if you'd like.
 

@@ -2,9 +2,9 @@
 name = "widggy"
 version = "0.9.0"
 description = "widggy: a local-first desktop widget studio by PixoDesigns"
-authors = ["S.Md.Afzal (PixoDesigns) <https://pixodesigns.in>"]
+authors = ["Saran S (PixoDesigns) <https://www.linkedin.com/in/sarandesigner/>"]
 license = "MIT"
-repository = "https://github.com/YOUR-USERNAME/widggy"
+repository = "https://github.com/saranvic321/Widggy---Local-Wiget-Maker"
 homepage = "https://pixodesigns.in"
 edition = "2021"
 rust-version = "1.77"

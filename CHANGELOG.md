@@ -2,7 +2,7 @@
 
 All notable changes to widggy. Newest first.
 
-## [0.9.0] - [RELEASE DATE]
+## [0.9.0] - 2026-12-18
 First open-source release, under the MIT License.
 
 ### New
@@ -16,10 +16,10 @@ First open-source release, under the MIT License.
 - Bloop got a new clay look, with 12 moods.
 - Credits for data services and fonts in Settings → About.
 
-## [0.6.0] - [RELEASE DATE]
+## [0.6.0]
 - Desktop Studio: a map of your monitor for placing widgets.
 - Widgets stay visible after Win+D and Explorer restarts.
 
-## [0.5.1] - [RELEASE DATE]
+## [0.5.1]
 - Import .widggy files, with permissions shown before you confirm.
 - The Fun Pack: six Bloop widgets.

@@ -12,10 +12,10 @@
   "devDependencies": {
     "@tauri-apps/cli": "^2.0.0"
   },
-  "author": "S.Md.Afzal (PixoDesigns, https://pixodesigns.in)",
+  "author": "Saran S (https://www.linkedin.com/in/sarandesigner/)",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR-USERNAME/widggy.git"
+    "url": "https://github.com/saranvic321/Widggy---Local-Wiget-Maker.git"
   }
 }

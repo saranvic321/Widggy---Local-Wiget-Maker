@@ -25,4 +25,4 @@ These files are brand assets and are **not** covered by the code license:
 
 If you publish a fork, please give it a new name and new icons, and replace Bloop with your own character.
 
-Questions or permission requests: [your-email@your-domain.com]
+Questions or permission requests: saranmd77@gmail.com

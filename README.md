@@ -35,7 +35,7 @@ Local-first: no account, no cloud, no tracking.</p>
 </p>
 
 ## Get widggy
-- **Microsoft Store:** [YOUR STORE LINK] (signed by Microsoft, updates automatically)
+- **Microsoft Store:** coming soon (signed by Microsoft, updates automatically)
 - **GitHub Releases:** installers from the [Releases](../../releases) page ([what's new](CHANGELOG.md))
 - **Build it yourself:** see below
 
@@ -43,8 +43,8 @@ Local-first: no account, no cloud, no tracking.</p>
 You need Windows, Node.js, the Microsoft C++ Build Tools and Rust. [BUILD-ON-WINDOWS.md](BUILD-ON-WINDOWS.md) walks through the one-time setup.
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/widggy.git
-cd widggy
+git clone https://github.com/saranvic321/Widggy---Local-Wiget-Maker.git
+cd Widggy---Local-Wiget-Maker
 npm install
 npm run dev     # run the app
 npm run build   # make the installers
@@ -75,4 +75,8 @@ The widggy name, logo, icons and the Bloop character are not covered by the lice
 Third-party credits are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ---
-Made by S.Md.Afzal · [PixoDesigns](https://pixodesigns.in)
+## Made by
+- **Saran S**, designer and maintainer · [LinkedIn](https://www.linkedin.com/in/sarandesigner/)
+- **PixoDesigns** · [Website](https://pixodesigns.in) · [LinkedIn](https://www.linkedin.com/company/106383698/)
+
+Questions, ideas or collaborations? Message on LinkedIn or email saranmd77@gmail.com.

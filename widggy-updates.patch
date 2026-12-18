@@ -1,0 +1,139 @@
+diff --git a/.github/ISSUE_TEMPLATE/config.yml b/.github/ISSUE_TEMPLATE/config.yml
+index 7717cd3..0c6f5e7 100644
+--- a/.github/ISSUE_TEMPLATE/config.yml
++++ b/.github/ISSUE_TEMPLATE/config.yml
+@@ -1,5 +1,5 @@
+ blank_issues_enabled: false
+ contact_links:
+   - name: Security problem
+-    url: https://github.com/YOUR-USERNAME/widggy/security/advisories/new
++    url: https://github.com/saranvic321/Widggy---Local-Wiget-Maker/security/advisories/new
+     about: Please report security issues privately, not as a public issue.
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6e932d8..9c0d94c 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -2,7 +2,7 @@
+ 
+ All notable changes to widggy. Newest first.
+ 
+-## [0.9.0] - [RELEASE DATE]
++## [0.9.0] - 2026-12-18
+ First open-source release, under the MIT License.
+ 
+ ### New
+@@ -16,10 +16,10 @@ First open-source release, under the MIT License.
+ - Bloop got a new clay look, with 12 moods.
+ - Credits for data services and fonts in Settings → About.
+ 
+-## [0.6.0] - [RELEASE DATE]
++## [0.6.0]
+ - Desktop Studio: a map of your monitor for placing widgets.
+ - Widgets stay visible after Win+D and Explorer restarts.
+ 
+-## [0.5.1] - [RELEASE DATE]
++## [0.5.1]
+ - Import .widggy files, with permissions shown before you confirm.
+ - The Fun Pack: six Bloop widgets.
+diff --git a/CODE_OF_CONDUCT.md b/CODE_OF_CONDUCT.md
+index fbcb0bd..7f30c14 100644
+--- a/CODE_OF_CONDUCT.md
++++ b/CODE_OF_CONDUCT.md
+@@ -16,6 +16,6 @@ widggy should be a friendly place for everyone, whatever their experience, backg
+ - Spam and self-promotion that has nothing to do with widggy.
+ 
+ ## What happens
+-Maintainers may edit or remove comments, close issues, or block people who break these rules. To report a problem privately, email [your-email@your-domain.com]. Reports are kept confidential.
++Maintainers may edit or remove comments, close issues, or block people who break these rules. To report a problem privately, email saranmd77@gmail.com. Reports are kept confidential.
+ 
+ This code is inspired by the [Contributor Covenant](https://www.contributor-covenant.org).
+diff --git a/README.md b/README.md
+index 079e0da..591009d 100644
+--- a/README.md
++++ b/README.md
+@@ -35,7 +35,7 @@ Local-first: no account, no cloud, no tracking.</p>
+ </p>
+ 
+ ## Get widggy
+-- **Microsoft Store:** [YOUR STORE LINK] (signed by Microsoft, updates automatically)
++- **Microsoft Store:** coming soon (signed by Microsoft, updates automatically)
+ - **GitHub Releases:** installers from the [Releases](../../releases) page ([what's new](CHANGELOG.md))
+ - **Build it yourself:** see below
+ 
+@@ -43,8 +43,8 @@ Local-first: no account, no cloud, no tracking.</p>
+ You need Windows, Node.js, the Microsoft C++ Build Tools and Rust. [BUILD-ON-WINDOWS.md](BUILD-ON-WINDOWS.md) walks through the one-time setup.
+ 
+ ```powershell
+-git clone https://github.com/YOUR-USERNAME/widggy.git
+-cd widggy
++git clone https://github.com/saranvic321/Widggy---Local-Wiget-Maker.git
++cd Widggy---Local-Wiget-Maker
+ npm install
+ npm run dev     # run the app
+ npm run build   # make the installers
+@@ -75,4 +75,8 @@ The widggy name, logo, icons and the Bloop character are not covered by the lice
+ Third-party credits are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+ 
+ ---
+-Made by S.Md.Afzal · [PixoDesigns](https://pixodesigns.in)
++## Made by
++- **Saran S**, designer and maintainer · [LinkedIn](https://www.linkedin.com/in/sarandesigner/)
++- **PixoDesigns** · [Website](https://pixodesigns.in) · [LinkedIn](https://www.linkedin.com/company/106383698/)
++
++Questions, ideas or collaborations? Message on LinkedIn or email saranmd77@gmail.com.
+diff --git a/SECURITY.md b/SECURITY.md
+index c385629..ffc2762 100644
+--- a/SECURITY.md
++++ b/SECURITY.md
+@@ -3,7 +3,7 @@
+ ## Reporting a problem
+ If you find a security issue, **please don't open a public issue.** Report it privately instead:
+ - On GitHub: open the **Security** tab of this repository and click **Report a vulnerability**, or
+-- Email [your-email@your-domain.com].
++- Email saranmd77@gmail.com.
+ 
+ Please include the widggy version, the steps to reproduce, and what an attacker could do. You'll get a reply within 7 days, and credit in the release notes if you'd like.
+ 
+diff --git a/TRADEMARKS.md b/TRADEMARKS.md
+index 2eb0743..7e18594 100644
+--- a/TRADEMARKS.md
++++ b/TRADEMARKS.md
+@@ -25,4 +25,4 @@ These files are brand assets and are **not** covered by the code license:
+ 
+ If you publish a fork, please give it a new name and new icons, and replace Bloop with your own character.
+ 
+-Questions or permission requests: [your-email@your-domain.com]
++Questions or permission requests: saranmd77@gmail.com
+diff --git a/package.json b/package.json
+index 34d363e..81faebf 100644
+--- a/package.json
++++ b/package.json
+@@ -12,10 +12,10 @@
+   "devDependencies": {
+     "@tauri-apps/cli": "^2.0.0"
+   },
+-  "author": "S.Md.Afzal (PixoDesigns, https://pixodesigns.in)",
++  "author": "Saran S (https://www.linkedin.com/in/sarandesigner/)",
+   "license": "MIT",
+   "repository": {
+     "type": "git",
+-    "url": "https://github.com/YOUR-USERNAME/widggy.git"
++    "url": "https://github.com/saranvic321/Widggy---Local-Wiget-Maker.git"
+   }
+ }
+diff --git a/src-tauri/Cargo.toml b/src-tauri/Cargo.toml
+index 9f67540..5f35b98 100644
+--- a/src-tauri/Cargo.toml
++++ b/src-tauri/Cargo.toml
+@@ -2,9 +2,9 @@
+ name = "widggy"
+ version = "0.9.0"
+ description = "widggy: a local-first desktop widget studio by PixoDesigns"
+-authors = ["S.Md.Afzal (PixoDesigns) <https://pixodesigns.in>"]
++authors = ["Saran S (PixoDesigns) <https://www.linkedin.com/in/sarandesigner/>"]
+ license = "MIT"
+-repository = "https://github.com/YOUR-USERNAME/widggy"
++repository = "https://github.com/saranvic321/Widggy---Local-Wiget-Maker"
+ homepage = "https://pixodesigns.in"
+ edition = "2021"
+ rust-version = "1.77"
